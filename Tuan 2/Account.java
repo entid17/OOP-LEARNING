@@ -1,7 +1,8 @@
 class Transaction {
     private final String transactionId;
-    private final double amount;
-    private final String timestamp;
+    private final double amount;        // Dùng final để gọi tham số 1 lần, tránh gọi lần tiếp theo
+    private final String timestamp;     // (*Đảm bảo không ai có thể sửa đổi dữ liệu của Transaction sau khi gọi constructor)
+
 
     public Transaction(String transactionId, double amount, String timestamp) {
         this.transactionId = transactionId;
@@ -10,7 +11,7 @@ class Transaction {
     }
 
     public String getTransactionId() {return this.transactionId;}
-    public double getAmount() {return this.amount;}
+    public double getAmount() {return this.amount;}          // Sử dụng getter thay vì setter để chi cho phép đọc chứ không được ghi/thay đổi
     public String getTimestamp() {return this.timestamp;}
 }
 
