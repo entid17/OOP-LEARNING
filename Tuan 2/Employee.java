@@ -20,11 +20,11 @@ class MyDate {
 
 public class Employee {
     public String name;
-    public MyDate birthday;
+    private MyDate birthday;
 
     public Employee(String name, MyDate birthday) {
         this.name = name;
-        this.birthday = birthday;
+        this.birthday = new MyDate(birthday);
     }
 
     public Employee(Employee other) {

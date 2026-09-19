@@ -1,7 +1,7 @@
 public class BankAccount {
     private String accountNumber;
     private double balance;
-    public String ownerName;
+    private String ownerName;
 
     public BankAccount(String accountNumber, String ownerName){
         this.accountNumber = accountNumber;
