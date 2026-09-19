@@ -1,5 +1,5 @@
 public class BankAccount {
-    private final String accountNumber;
+    private String accountNumber;
     private double balance;
     public String ownerName;
 
