@@ -1,4 +1,3 @@
-// File: StoreProduct.java
 import java.util.Scanner;
 
 public class StoreProduct {
@@ -50,7 +49,7 @@ public class StoreProduct {
             totalRevenue += revenue; // Cộng dồn vào quỹ chung
             System.out.println("Đã bán " + amount + " sản phẩm '" + this.name + "'. Doanh thu: " + revenue + ". Tồn kho còn: " + this.quantity);
         } else {
-            // Xuất lỗi ra luồng lỗi chuẩn System.err theo đúng yêu cầu bài giảng
+            // Xuất lỗi ra luồng lỗi chuẩn System.err theo đúng yêu cầu
             System.err.println("Không đủ hàng trong kho cho sản phẩm: " + this.name);
         }
     }

@@ -1,4 +1,3 @@
-// File: SmartLight.java
 
 // Lớp phụ: KHÔNG dùng từ khóa public
 class CentralHub {
