@@ -18,6 +18,7 @@ public class Pair<K, V> {
     public String toString() {
         return key + " - " + value;
     }
+
     public static void main(String[] args) {
         Pair<String, Integer> i1 = new Pair<>("Tuổi", 20);
         Pair<String, String> i2 = new Pair<>("Mã SV", "SV001");
