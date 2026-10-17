@@ -148,7 +148,7 @@ public class MainApp {
 
         customConfig.setTheme("Light");
         customConfig.addPermission("DELETE");
-        
+
         defaultConfig.printConfig("Bản gốc (defaultConfig)");
         customConfig.printConfig("Bản sao (customConfig)");
     }
