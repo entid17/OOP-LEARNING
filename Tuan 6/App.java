@@ -58,8 +58,13 @@ class MacFactory implements UIFactory {
 public class App {
     public static void main(String[] args) {
         String osConfig = (args.length > 0) ? args[0] : "win";
+        //Nếu lấy luôn String osConfig = args[0] thì mảng args sẽ là mảng rỗng
+        //Phải sử dụng điều kiện trên để cho an toàn
 
         UIFactory factory;
+        //Tại 1 biến factory trên Stack chua trỏ vào đâu trên Heap
+        //Nếu viết tạo một ô nhớ Win hay Mac trên Heap sẽ vi phạm tính đa hình
+        //phải sửa đi sửa lại rất tốn thời gian
 
         if (osConfig.equalsIgnoreCase("win")) {
             factory = new WindowsFactory();

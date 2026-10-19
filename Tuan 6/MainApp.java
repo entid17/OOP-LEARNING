@@ -1,6 +1,7 @@
 import java.util.ArrayList;
 import java.util.List;
 
+//YC1: Singleton
 class Logger {
     private static volatile Logger instance = null;
 
@@ -22,6 +23,7 @@ class Logger {
     }
 }
 
+//YC2: Factory Method
 interface Export {
     void exportData();
 }
@@ -59,6 +61,7 @@ class ExcelExportCreator extends ExportCreator {
     }
 }
 
+//YC3: Adapter
 class OldPlayer {
     public void playFile(String name) {
         System.out.println("OldPlayer đang phát tệp: " + name);
@@ -81,6 +84,7 @@ class PlayerAdapter implements Player {
     }
 }
 
+//YC4: Prototype
 class AppConfiguration implements Cloneable {
     private String theme;
     private int maxConnections;
