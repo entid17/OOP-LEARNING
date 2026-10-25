@@ -9,6 +9,10 @@ class AnotherBankAccount {
         balance -= amount;
     }
 
+    //Với việc có synchronized, luồng đầu tiên chạy và cập nhật xong rồi mới tiến đến
+    //luồng thứ hai
+
+    //Nếu không có, 2 luồng sẽ tự động ghi đè lên nhau, gây ra sai kết quả kì vọng
     public int getBalance() {
         return balance;
     }
