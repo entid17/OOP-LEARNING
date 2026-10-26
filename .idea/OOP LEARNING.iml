@@ -5,6 +5,12 @@
     <content url="file://$MODULE_DIR$">
       <sourceFolder url="file://$MODULE_DIR$/Tuan 1" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Tuan 2" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Tuan3" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Demoo" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Tuan 4" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Tuan 5" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Tuan 6" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Tuan 7" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
