@@ -1,0 +1,9 @@
+Các nhiệm vụ mà StudentManager đang đảm nhận
+
+Lớp hiện tại làm đồng thời các công việc:
+- Lưu thông tin sinh viên: studentId, name, gpa.
+- Lưu thông tin môn học: courseId, courseName, credits.
+- Lưu điểm thành phần: midtermScore, finalScore, assignmentScore.
+- Tính điểm tổng kết bằng calculateFinalGrade().
+- Xếp loại học lực bằng getAcademicStatus().
+- In bảng điểm bằng printTranscript().
