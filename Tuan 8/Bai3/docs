@@ -1,0 +1,22 @@
+1. Vấn đề của fuelLevel và batteryPercent
+Hai thuộc tính này đang nằm trong Bai4.Vehicle, nên tất cả lớp con đều kế thừa chúng:
+- MotorBike, Bai4.Car có batteryPercent dù không dùng.
+- ElectricCar có fuelLevel dù không dùng.
+Đây là dấu hiệu Refused Bequest: lớp con kế thừa những thành phần không phù hợp với mình.
+
+Giải pháp: Áp dụng Push Down Field, chuyển dữ liệu xuống nhánh phù hợp:
+- Tạo lớp FuelVehicle kế thừa Bai4.Vehicle, chứa fuelLevel và phương thức refuel().
+- MotorBike và Bai4.Car kế thừa FuelVehicle.
+- Chuyển batteryPercent xuống ElectricCar.
+Nhờ vậy, hai loại xe chạy xăng còn có thể dùng chung refuel().
+
+
+2. Vấn đề của getInfo()
+Ba phương thức có cấu trúc gần như giống nhau, chỉ khác tên loại xe:
+
+return "Xe máy [" + plate + "] - " + brand;
+return "Ô tô [" + plate + "] - " + brand;
+return "Xe điện [" + plate + "] - " + brand;
+
+Giải pháp: Áp dụng Pull Up Method, đưa getInfo() lên Bai4.Vehicle.
+           Phần khác biệt được tách thành phương thức getVehicleType() để từng lớp con tự định nghĩa.
