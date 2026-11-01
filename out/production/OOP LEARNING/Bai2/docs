@@ -1,0 +1,5 @@
+1. Xác định vấn đề và hướng refactor
+- Long Method: printPayroll() vừa tính lương, tính bảo hiểm, tính thuế, vừa in bảng lương.
+               Áp dụng Extract Method để tách từng công việc thành phương thức riêng.
+- Magic Number: Các số như 0.08, 0.015, 11000000, 5000000… không giải thích ý nghĩa. Áp dụng Replace Magic Number with Constant.
+- Biểu thức khó hiểu: Tách actualSalary * 0.08 và actualSalary * 0.015 thành hai biến socialInsurance và healthInsurance

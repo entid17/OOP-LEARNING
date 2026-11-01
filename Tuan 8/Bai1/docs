@@ -1,0 +1,20 @@
+Đoạn A:
+- Code smell: Tên biến khó hiểu (Mysterious Name), số thiếu ý nghĩa (Magic Number) và tham số không sử dụng (Unused Parameter).
+- Vấn đề: Các tên h, r, m, f không thể hiện rõ mục đích; số 0.9 không giải thích ý nghĩa; tham số t được khai báo nhưng không dùng.
+- Refactor: Đổi tên biến và tham số cho rõ nghĩa (Rename Variable/Parameter), thay 0.9 bằng hằng số có tên (Extract Constant,
+            loại bỏ tham số t (Remove Parameter).
+Đoạn B:
+- Code smell: Lớp đảm nhiệm quá nhiều trách nhiệm (Large Class).
+- Vấn đề: UserService vừa tìm người dùng, gửi email, hiển thị hồ sơ, vừa xuất CSV.
+- Refactor: Tách lớp (Extract Class) thành các lớp phụ trách riêng việc tìm người dùng, gửi email, hiển thị hồ sơ và xuất CSV.
+
+Đoạn C:
+- Code smell: Chuỗi điều kiện phân loại đối tượng (Switch Statements / Type Code Conditional).
+- Vấn đề: Phương thức sử dụng nhiều if để chọn công thức theo shapeType. Mỗi khi thêm loại hình mới, phải sửa phương thức, khiến code khó mở rộng.
+- Refactor: Thay điều kiện bằng đa hình (Replace Conditional with Polymorphism).
+            Tạo interface Shape và các lớp Rectangle, Triangle, Circle, mỗi lớp tự triển khai phương thức getArea().
+Đoạn D:
+- Code smell: Nhóm dữ liệu đi cùng nhau (Data Clumps).
+- Vấn đề: Các trường authorEmail, authorName, authorPhone, authorAddress cùng mô tả tác giả
+   nhưng được đặt trực tiếp trong lớp Report, khiến dữ liệu tác giả và báo cáo bị trộn lẫn.
+- Refactor: Tách lớp (Extract Class), chuyển các trường thông tin tác giả sang lớp Author, sau đó để Report chứa một thuộc tính author kiểu Author.
